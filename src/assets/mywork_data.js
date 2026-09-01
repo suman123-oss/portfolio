@@ -7,13 +7,14 @@
 import netflix_image from '../assets/netflix_image.png'
 import emp_image from '../assets/emp-image.png'
 import movie_search_app from '../assets/movie-search-app.png'
+import e_commerce from '../assets/e-commerce_image.png'
 
 const mywork_data = [
     {
         w_no:1,
         w_name:"Employee Management System",
         w_img:emp_image,
-        w_url:'https://willowy-chebakia-972062.netlify.app/'
+        w_url:'https://employee-management-system-bay-beta.vercel.app/'
 
     },
     {
@@ -28,7 +29,12 @@ const mywork_data = [
         w_img:movie_search_app,
         w_url:'https://github.com/suman123-oss/Movie-search-app'
     },
-    
+    {
+        w_no:4,
+        w_name:"E Commerce App",
+        w_img:e_commerce,
+        w_url:'https://e-commerce-one-theta-42.vercel.app/'
+    },
 ]
  
 export default mywork_data;
